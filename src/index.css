@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official Calipho Brand Palette (from Brand Guideline 2025) */
+  --color-calipho-violet: #8A00C0;
+  --color-calipho-plum: #7F0075;
+  --color-calipho-mint: #42D687;
+  --color-calipho-black: #231F20;
+  --color-calipho-obsidian: #0E0B10;
+  --color-calipho-surface: #161119;
+  --color-calipho-feather: #EDEDED;
+
+  /* Official Brand Typography */
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --calipho-violet: #8A00C0;
+  --calipho-plum: #7F0075;
+  --calipho-mint: #42D687;
+  --calipho-black: #231F20;
+  --calipho-feather: #EDEDED;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0E0B10;
+    color: #EDEDED;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature Calipho brand gradient utilities */
+.text-calipho-gradient {
+  background: linear-gradient(120deg, #FFFFFF 0%, #E7B8FF 40%, #B855FF 75%, #42D687 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-calipho-violet-gradient {
+  background: linear-gradient(115deg, #8A00C0 0%, #7F0075 55%, #42D687 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-calipho-brand {
+  background: linear-gradient(135deg, #8A00C0 0%, #7F0075 100%);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(35, 31, 32, 0.08);
+}
+
+/* Marquee animation for kinetic trust strip */
+@keyframes calipho-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-calipho-marquee {
+  animation: calipho-marquee 32s linear infinite;
+}
+
+.animate-calipho-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-calipho-marquee {
+    animation: none;
+  }
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0E0B10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8A00C0, #7F0075);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #A324D8, #42D687);
+}
