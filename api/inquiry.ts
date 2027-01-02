@@ -92,7 +92,7 @@ export async function POST(request: Request): Promise<Response> {
 
   return jsonResponse({
     ok: true,
-    message: `Thank you, ${name}. A specialist from our ${branch} boutique will contact you shortly.`,
+    message: `Thank you, ${name}. A specialist from our ${branch} Store will contact you shortly.`,
   });
 }
 

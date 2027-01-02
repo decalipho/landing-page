@@ -10,6 +10,8 @@ export interface StoreLocation {
   phoneHref: string;
   whatsappHref: string;
   mapsHref: string;
+  instagramHandle: string;
+  instagramUrl: string;
   hours: string;
   highlights: string[];
 }
@@ -35,7 +37,24 @@ export const BRAND_LEGAL = {
   website: 'https://www.calipho.in',
   websiteDisplay: 'www.calipho.in',
   instagramHandle: '@calipho_',
-  instagramUrl: 'https://www.instagram.com/calipho_/',
+  instagramUrl: 'https://www.instagram.com/calipho_',
+  instagramAccounts: [
+    {
+      label: 'Calicut (Main)',
+      handle: '@calipho_',
+      url: 'https://www.instagram.com/calipho_',
+    },
+    {
+      label: 'Nadapuram',
+      handle: '@calipho.nadapuram',
+      url: 'https://www.instagram.com/calipho.nadapuram',
+    },
+    {
+      label: 'Perinthalmanna',
+      handle: '@calipho.perinthalmanna',
+      url: 'https://www.instagram.com/calipho.perinthalmanna',
+    },
+  ],
   primaryPhoneDisplay: '+91 623 555 66 11',
   primaryPhoneHref: 'tel:+916235556611',
   primaryWhatsappHref:
@@ -57,7 +76,7 @@ export const TRUST_METRICS = [
   },
   {
     value: '03',
-    label: 'Experience Boutiques',
+    label: 'Experience Stores',
     detail: 'Calicut, Nadapuram & Perinthalmanna',
   },
   {
@@ -73,7 +92,7 @@ export const MARQUEE_ITEMS = [
   'Seamless Upgrade & Exchange',
   'Curated MagSafe & Lifestyle Accessories',
   'Flexible Financing Options',
-  '3 Kerala Experience Boutiques',
+  '3 Kerala Experience Stores',
   'Trusted Since 2017',
 ];
 
@@ -141,7 +160,7 @@ export const SERVICES: ServiceItem[] = [
     eyebrow: 'Accessible Ownership',
     title: 'Flexible EMI & Financing',
     description:
-      'Own your preferred Apple flagship or certified device with structured monthly plans designed for convenience and minimal paperwork right inside our boutique.',
+      'Own your preferred Apple flagship or certified device with structured monthly plans designed for convenience and minimal paperwork right inside our Store.',
     features: [
       'Instant in-store eligibility check',
       'Tailored monthly installment options',
@@ -181,7 +200,7 @@ export const EXPERIENCE_PILLARS = [
   },
   {
     step: '03',
-    title: 'Boutique Hospitality',
+    title: 'Store Hospitality',
     description:
       'Step into thoughtfully designed, solar-powered spaces where unhurried consultations replace crowded retail counters.',
   },
@@ -197,7 +216,7 @@ export const STORE_LOCATIONS: StoreLocation[] = [
   {
     id: 'calicut',
     city: 'Calicut',
-    label: 'Kozhikode — Flagship Boutique',
+    label: 'Kozhikode Experience Store',
     isFlagship: true,
     addressLine1: 'Falcon 7 Tower, Kottaram Road',
     addressLine2: 'Nadakkavu, Kozhikode, Kerala',
@@ -208,7 +227,9 @@ export const STORE_LOCATIONS: StoreLocation[] = [
       'https://wa.me/916235556611?text=Hello%20Calipho%20Calicut%2C%20I%20would%20like%20to%20visit%20or%20inquire%20about%20a%20device.',
     mapsHref:
       'https://www.google.com/maps/search/?api=1&query=Falcon+7+Tower+Kottaram+Road+Nadakkavu+Kozhikode+673006',
-    hours: 'Open Daily · 10:00 AM – 9:00 PM',
+    instagramHandle: '@calipho_',
+    instagramUrl: 'https://www.instagram.com/calipho_',
+    hours: 'Open Daily · 10:00 AM – 10:00 PM',
     highlights: ['Flagship Lounge', 'Certified Pre-Owned Vault', 'Full Accessories Wall'],
   },
   {
@@ -224,7 +245,9 @@ export const STORE_LOCATIONS: StoreLocation[] = [
       'https://wa.me/916235556653?text=Hello%20Calipho%20Nadapuram%2C%20I%20would%20like%20to%20inquire%20about%20a%20device%20or%20accessory.',
     mapsHref:
       'https://www.google.com/maps/search/?api=1&query=City+Centre+Kasthoorikulam+Nadapuram+Kerala+673504',
-    hours: 'Open Daily · 10:00 AM – 9:00 PM',
+    instagramHandle: '@calipho.nadapuram',
+    instagramUrl: 'https://www.instagram.com/calipho.nadapuram',
+    hours: 'Open Daily · 10:00 AM – 10:00 PM',
     highlights: ['Instant Trade-In Desk', 'Apple Ecosystem', 'EMI Assistance'],
   },
   {
@@ -239,7 +262,9 @@ export const STORE_LOCATIONS: StoreLocation[] = [
       'https://wa.me/916235556652?text=Hello%20Calipho%20Perinthalmanna%2C%20I%20would%20like%20to%20inquire%20about%20a%20device%20or%20accessory.',
     mapsHref:
       'https://www.google.com/maps/search/?api=1&query=Calipho+Bypass+Road+Opposite+Mend+Perinthalmanna+Kerala',
-    hours: 'Open Daily · 10:00 AM – 9:00 PM',
+    instagramHandle: '@calipho.perinthalmanna',
+    instagramUrl: 'https://www.instagram.com/calipho.perinthalmanna',
+    hours: 'Open Daily · 10:00 AM – 10:00 PM',
     highlights: ['Sealed & Certified Range', 'MagSafe Studio', 'Easy Parking'],
   },
 ];

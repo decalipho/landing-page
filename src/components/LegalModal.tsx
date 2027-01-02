@@ -78,7 +78,7 @@ export function LegalModal({ activeDoc, onClose }: LegalModalProps) {
                   <strong className="text-white">{BRAND_LEGAL.marketingName}</strong> (
                   {BRAND_LEGAL.websiteDisplay}), respects your privacy. This policy explains
                   how we handle personal information submitted through our website, store
-                  boutiques, phone lines, and official WhatsApp Business / Meta channels.
+                  Stores, phone lines, and official WhatsApp Business / Meta channels.
                 </p>
                 <h3 className="pt-2 font-display text-base font-semibold text-white">
                   1. Information We Collect
@@ -113,7 +113,7 @@ export function LegalModal({ activeDoc, onClose }: LegalModalProps) {
                   These terms govern inquiries, consultations, and retail services offered by{' '}
                   <strong className="text-white">{BRAND_LEGAL.legalName}</strong> (trading as{' '}
                   <strong className="text-white">{BRAND_LEGAL.marketingName}</strong>) across
-                  our authorized Kerala boutiques and digital channels.
+                  our authorized Kerala Stores and digital channels.
                 </p>
                 <h3 className="pt-2 font-display text-base font-semibold text-white">
                   1. Product Availability &amp; Pricing

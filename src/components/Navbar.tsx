@@ -6,7 +6,7 @@ const NAV_LINKS = [
   { label: 'Services', href: '#services' },
   { label: 'Story', href: '#experience' },
   { label: 'Standards', href: '#standards' },
-  { label: 'Boutiques', href: '#locations' },
+  { label: 'Stores', href: '#locations' },
   { label: 'Contact', href: '#inquiry' },
 ];
 
@@ -38,18 +38,16 @@ export function Navbar() {
         initial={{ y: -24, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled ? 'py-3' : 'py-5'
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? 'py-3' : 'py-5'
+          }`}
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Primary navigation"
-            className={`flex items-center justify-between rounded-full px-5 py-2.5 transition-all duration-500 ${
-              scrolled
+            className={`flex items-center justify-between rounded-full px-5 py-2.5 transition-all duration-500 ${scrolled
                 ? 'border border-white/12 bg-[#140F17]/82 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl'
                 : 'border border-white/8 bg-white/[0.04] backdrop-blur-md'
-            }`}
+              }`}
           >
             {/* Official Primary Logo */}
             <a

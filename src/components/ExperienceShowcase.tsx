@@ -120,7 +120,7 @@ export function ExperienceShowcase() {
               <strong className="font-semibold text-white">{BRAND_LEGAL.marketingName}</strong>{' '}
               (operated by{' '}
               <strong className="font-semibold text-white">{BRAND_LEGAL.legalName}</strong>)
-              —combining luxury boutique aesthetics, solar-powered flagship design,
+              —combining luxury Store aesthetics, solar-powered flagship design,
               and a seamless upgrade ecosystem trusted by over 170,000 community members.
             </motion.p>
 

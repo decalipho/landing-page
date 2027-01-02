@@ -111,25 +111,28 @@ export function Footer({ onOpenLegal }: FooterProps) {
               {BRAND_LEGAL.tagline} Brand-new sealed Apple devices, certified
               pre-owned iPhones, seamless upgrades, and curated accessories across Kerala.
             </p>
-            <div className="mt-6 flex items-center gap-3">
-              <a
-                href={BRAND_LEGAL.instagramUrl}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Calipho Instagram"
-                className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2 text-xs font-medium text-white/80 transition hover:border-[#8A00C0] hover:bg-[#8A00C0]/20 hover:text-white"
-              >
-                <Instagram className="h-3.5 w-3.5" />
-                {BRAND_LEGAL.instagramHandle}
-              </a>
+            <div className="mt-6 flex flex-wrap items-center gap-2.5">
+              {BRAND_LEGAL.instagramAccounts.map((account) => (
+                <a
+                  key={account.handle}
+                  href={account.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Calipho ${account.label} Instagram (${account.handle})`}
+                  className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-white/80 transition hover:border-[#8A00C0] hover:bg-[#8A00C0]/20 hover:text-white"
+                >
+                  <Instagram className="h-3.5 w-3.5 shrink-0" />
+                  {account.handle}
+                </a>
+              ))}
               <a
                 href={BRAND_LEGAL.website}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Calipho Website"
-                className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2 text-xs font-medium text-white/80 transition hover:border-[#42D687] hover:bg-[#42D687]/15 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-white/80 transition hover:border-[#42D687] hover:bg-[#42D687]/15 hover:text-white"
               >
-                <Globe className="h-3.5 w-3.5" />
+                <Globe className="h-3.5 w-3.5 shrink-0" />
                 {BRAND_LEGAL.websiteDisplay}
               </a>
             </div>
@@ -166,15 +169,27 @@ export function Footer({ onOpenLegal }: FooterProps) {
                   {store.phoneDisplay}
                 </a>
                 <br />
-                <a
-                  href={store.mapsHref}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-white/50 transition hover:text-white"
-                >
-                  Google Maps
-                  <ArrowUpRight className="h-3 w-3" />
-                </a>
+                <div className="mt-2 flex flex-col items-start gap-1.5">
+                  <a
+                    href={store.mapsHref}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-medium text-white/50 transition hover:text-white"
+                  >
+                    Google Maps
+                    <ArrowUpRight className="h-3 w-3" />
+                  </a>
+                  <a
+                    href={store.instagramUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`${store.city} Instagram (${store.instagramHandle})`}
+                    className="inline-flex items-center gap-1.5 text-[11px] font-medium text-white/50 transition hover:text-[#E7B8FF]"
+                  >
+                    <Instagram className="h-3 w-3 shrink-0" />
+                    {store.instagramHandle}
+                  </a>
+                </div>
               </div>
             ))}
           </div>

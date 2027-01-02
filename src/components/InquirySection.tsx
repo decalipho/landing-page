@@ -75,7 +75,7 @@ export function InquirySection() {
       setStatus('success');
       setFeedback(
         data.message ||
-          'Thank you! A Calipho specialist from your preferred boutique will reach out shortly.'
+        'Thank you! A Calipho specialist from your preferred Store will reach out shortly.'
       );
       setForm(INITIAL_STATE);
     } catch {
@@ -125,7 +125,7 @@ export function InquirySection() {
             </motion.h2>
             <p className="mt-5 text-sm leading-relaxed text-white/70 sm:text-base">
               Ask about current availability, reserve a certified pre-owned model,
-              or request a quick trade-in estimate from your nearest Calipho boutique.
+              or request a quick trade-in estimate from your nearest Calipho Store.
             </p>
 
             {/* Quick Direct Actions */}
@@ -242,7 +242,7 @@ export function InquirySection() {
                     htmlFor="inquiry-branch"
                     className="mb-2 block text-xs font-semibold tracking-wider text-white/75 uppercase"
                   >
-                    Preferred Boutique
+                    Preferred Store
                   </label>
                   <select
                     id="inquiry-branch"

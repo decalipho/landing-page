@@ -119,7 +119,7 @@ export function Hero() {
                 className="inline-flex items-center gap-2.5 rounded-full border border-white/16 bg-white/[0.05] px-7 py-4 text-sm font-semibold text-white/90 backdrop-blur-md transition-all duration-300 hover:border-[#42D687]/50 hover:bg-white/[0.09] hover:text-white"
               >
                 <MapPin className="h-4 w-4 text-[#42D687]" />
-                Find a Boutique
+                Find a Store
               </a>
             </motion.div>
 
@@ -139,7 +139,7 @@ export function Hero() {
               <div>
                 <p className="font-display text-xl font-bold text-white sm:text-2xl">03</p>
                 <p className="mt-1 text-[11px] font-medium tracking-wide text-white/50 uppercase">
-                  Boutiques
+                  Stores
                 </p>
               </div>
               <div>
