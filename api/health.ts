@@ -10,6 +10,7 @@ export default function handler(_req: Request): Response {
     brand: {
       legalName: 'DE CALIPHO LLP',
       marketingName: 'Calipho',
+      gstin: '32AAYFD2113M1ZB',
       website: 'https://www.calipho.in',
       branches: ['Calicut', 'Nadapuram', 'Perinthalmanna'],
     },

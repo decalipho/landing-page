@@ -60,6 +60,7 @@ export const BRAND_LEGAL = {
   primaryWhatsappHref:
     'https://wa.me/916235556611?text=Hello%20Calipho%2C%20I%20would%20like%20to%20inquire%20about%20Apple%20devices%20and%20accessories.',
   entityType: 'Limited Liability Partnership (LLP)',
+  gstin: '32AAYFD2113M1ZB',
   jurisdiction: 'Kozhikode, Kerala, India',
 };
 

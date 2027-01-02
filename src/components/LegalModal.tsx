@@ -67,7 +67,8 @@ export function LegalModal({ activeDoc, onClose }: LegalModalProps) {
               {activeDoc === 'privacy' ? 'Privacy Policy' : 'Terms of Service'}
             </h2>
             <p className="mt-1 text-xs text-white/50">
-              Effective Date: January 1, 2026 · Operated by {BRAND_LEGAL.legalName}
+              Effective Date: January 1, 2026 · Operated by {BRAND_LEGAL.legalName} · GSTIN:{' '}
+              <span className="font-mono tracking-wide text-white/75">{BRAND_LEGAL.gstin}</span>
             </p>
 
             {activeDoc === 'privacy' ? (

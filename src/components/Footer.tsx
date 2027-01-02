@@ -67,6 +67,12 @@ export function Footer({ onOpenLegal }: FooterProps) {
 
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/10 pt-5 text-xs text-white/60">
             <span>
+              <strong className="text-white/85">GSTIN:</strong>{' '}
+              <span className="font-mono tracking-wide text-white/90">
+                {BRAND_LEGAL.gstin}
+              </span>
+            </span>
+            <span>
               <strong className="text-white/85">Registered Region:</strong>{' '}
               {BRAND_LEGAL.jurisdiction}
             </span>
